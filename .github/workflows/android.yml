@@ -85,7 +85,7 @@ jobs:
 
       - name: Release anlegen (nur bei Tags)
         if: github.ref_type == 'tag'
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: ${{ runner.temp }}/wortjagd.apk
           generate_release_notes: true
