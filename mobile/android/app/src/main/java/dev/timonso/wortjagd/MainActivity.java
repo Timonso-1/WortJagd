@@ -1,4 +1,4 @@
-package de.timonso.wortjagd;
+package dev.timonso.wortjagd;
 
 import com.getcapacitor.BridgeActivity;
 
