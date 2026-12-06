@@ -1,10 +1,10 @@
 apply plugin: 'com.android.application'
 
 android {
-    namespace = "de.timonso.wortjagd"
+    namespace = "dev.timonso.wortjagd"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "de.timonso.wortjagd"
+        applicationId "dev.timonso.wortjagd"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         // In CI aus Lauf-Nummer und Tag gesetzt

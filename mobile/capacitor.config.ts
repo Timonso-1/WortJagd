@@ -10,7 +10,7 @@ try {
 }
 
 const config: CapacitorConfig = {
-  appId: "de.timonso.wortjagd",
+  appId: "dev.timonso.wortjagd",
   appName: "Wortjagd",
   webDir: "dist",
   backgroundColor: "#000000",
