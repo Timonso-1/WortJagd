@@ -20,7 +20,7 @@
     "geist": "^1.9.2",
     "i18n-iso-countries": "^7.14.0",
     "jose": "^6.2.19",
-    "lucide-react": "^1.86.0",
+    "lucide-react": "^1.87.0",
     "nanoid": "^5.0.9",
     "next": "^15.5.28",
     "next-auth": "^5.0.0-beta.32",
